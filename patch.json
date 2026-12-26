@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "base_version": "0.6.75",
+  "base_manifest_sha256": "9878a3b717874e69937b2523e060e59d227455575f6edf5310a30460e35d437f",
+  "target_version": "0.6.76"
+}
